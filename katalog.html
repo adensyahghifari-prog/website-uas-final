@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Koleksi — Fathur’s blue personal library</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi Utama">
+      <a href="index.html" class="brand">
+        <img src="gambar/logo.jpeg" alt="Logo Fathur’s blue personal library" class="brand-logo" />
+        <span>Fathur’s blue personal library</span>
+      </a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Buka Menu">
+        ☰ Menu
+      </button>
+
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="katalog.html" class="aktif">Katalog Koleksi</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="berita.html">Berita &amp; Artikel</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="petugas.html">Petugas</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HEADER HALAMAN KATALOG -->
+    <section class="katalog-header" aria-labelledby="judul-katalog">
+      <span class="hero-tag">Repositori &amp; Daftar Bibliografi</span>
+      <h1 id="judul-katalog">Katalog Koleksi</h1>
+      <p>
+        Daftar koleksi bacaan, artikel, jurnal, dan rujukan terpilih di <strong>Fathur’s blue personal library</strong>
+        lengkap dengan metadata bibliografis (pengarang, penerbit, tahun, nomor panggil, dan ISBN/ISSN).
+      </p>
+    </section>
+
+    <!-- FILTER KATEGORI & PENCARIAN SEDERHANA -->
+    <section class="katalog-kontrol" aria-label="Filter dan Pencarian Koleksi">
+      <div class="kontrol-bar">
+        <input
+          type="search"
+          id="cariKoleksi"
+          class="input-katalog"
+          placeholder="Cari judul, pengarang, nomor panggil, atau ISBN..."
+          aria-label="Cari koleksi"
+        />
+        <select id="filterKategori" class="select-katalog" aria-label="Filter berdasarkan kategori">
+          <option value="semua">Semua Kategori (10)</option>
+          <option value="Ilmu Perpustakaan">Ilmu Perpustakaan</option>
+          <option value="Literasi Digital">Literasi Digital</option>
+          <option value="Otomasi & OPAC">Otomasi &amp; OPAC</option>
+          <option value="Desain Web">Desain Web</option>
+        </select>
+      </div>
+      <p id="infoJumlahKoleksi" class="info-jumlah">Menampilkan 10 dari 10 koleksi</p>
+    </section>
+
+    <!-- DAFTAR 10 KOLEKSI -->
+    <section class="katalog-daftar" aria-labelledby="judul-daftar-koleksi">
+      <h2 id="judul-daftar-koleksi" class="section-title">Daftar Koleksi (1–10)</h2>
+
+      <div id="gridKatalog" class="grid-katalog">
+        <!-- 1 -->
+        <article class="card-katalog" data-kategori="Ilmu Perpustakaan">
+          <img src="gambar/COVER-1.jpeg" alt="Sampul Pengantar Ilmu Perpustakaan dan Informasi" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">SENJA</span>
+            <h3>01.SMisteri di Sinar Senja</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang:</strong> V. Lestari</li>
+              <li><strong>Penerbit:</strong> PT Gramedia Pustaka Utama</li>
+              <li><strong>Tahun:</strong> 10 September 2015</li>
+              <li><strong>Nomor Panggil: </strong>899.2213 LES m </li>
+              <li><strong>ISBN:</strong>  9786020318066, 6020318060</li>
+              <li><strong>Format:</strong> Buku elektronik</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/Misteri_di_Sinar_Senja/o0lFDwAAQBAJ?hl=id&gbpv=1&dq=Senja%20di%20Ujung%20Jalan&pg=PA4&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="card-katalog" data-kategori="Literasi Digital">
+          <img src="gambar/COVER-2.jpeg" alt="Sampul Cakap Bermedia dan Evaluasi Informasi" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">Rencana Allah Yang Menakjubkan</span>
+            <h3>02.Kisah Alkitab Anak: Rencana Allah Yang Menakjubkan</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang: </strong>Amy Parker</li>
+              <li><strong>Penerbit: </strong>  Bhuana Ilmu Populer</li>
+              <li><strong>Tahun: </strong> 18 Oktober 2023</li>
+              <li><strong>Nomor Panggil: </strong>220.9505 KIS k</li>
+              <li><strong>ISBN: </strong> 9786230413445, 6230413442</li>
+              <li><strong>Format: </strong> Buku elektronik</li>
+            </ul>
+           <a href="https://www.google.co.id/books/edition/Kisah_Alkitab_Anak_Rencana_Allah_Yang_Me/KZ_eEAAAQBAJ?hl=id&gbpv=1&dq=Tanpa%20Rencana%202023&pg=PA3&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="card-katalog" data-kategori="Desain Web">
+          <img src="gambar/COVER-3.jpeg" alt="Sampul Prinsip Antarmuka dan Pengalaman Pengguna" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">Seorang Pria</span>
+            <h3>03.Seorang Pria yang Melalui Duka dengan Mencuci Piring</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang: </strong>  Andreas Kurniawan</li>
+              <li><strong>Penerbit: </strong> Gramedia Pustaka Utama</li>
+              <li><strong>Tahun: </strong>13 Desember 2023</li>
+              <li><strong>Nomor Panggil: </strong> 155.937 KUR s</li>
+              <li><strong>ISBN: </strong>  9786020674681, 6020674681</li>
+              <li><strong>Format:</strong> Buku elektronik</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/Seorang_Pria_yang_Melalui_Duka_dengan_Me/revoEAAAQBAJ?hl=id&gbpv=1&dq=Seorang%20Pria%20yang%20Melalui%20Duka%20dengan%20Mencuci%20Piring&pg=PA1&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="card-katalog" data-kategori="Ilmu Perpustakaan">
+          <img src="gambar/COVER-4.jpeg" alt="Sampul Dasar-Dasar Katalogisasi dan Pengolahan Bahan Pustaka" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">Agama</span>
+            <h3>04. Agama & kekuasaan</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang: </strong> Syahrir Ibnu.</li>
+              <li><strong>Penerbit: </strong>  Kamiya Jaya Aquatic</li>
+              <li><strong>Tahun: </strong> 22 September 2026</li>
+              <li><strong>Nomor Panggil: </strong> 201.72 AGA a</li>
+              <li><strong>ISBN: </strong>  9786347952066, 6347952068</li>
+              <li><strong>Format:</strong> Buku elektronik</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/Agama_kekuasaan/vPQUEgAAQBAJ?hl=id&gbpv=1&dq=Perkumpulan%20Anak%20Luar%20Nikah%202026&pg=PP1&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+         <!-- 5 -->
+        <article class="card-katalog" data-kategori="Otomasi & OPAC">
+          <img src="gambar/COVER-5.jpeg" alt="Sampul Adopsi OPAC Menggunakan Technology Acceptance Model" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">Drama </span>
+            <h3>06. Drama Keluarga Lumut</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang: </strong>  Winona Araminta</li>
+              <li><strong>Penerbit: </strong>  GagasMedia</li>
+              <li><strong>Tahun: </strong> September 2024</li>
+              <li><strong>Nomor Panggil: </strong> 899.2213 DRA d</li>
+              <li><strong>ISBN: </strong> 9786234932935, 6234932932</li>
+              <li><strong>Format:</strong>  Buku elektronik</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/Drama_Keluarga_Lumut/w_IkEQAAQBAJ?hl=id&gbpv=1&dq=Debatin%20Aja%20Bestie&pg=PP1&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+
+        <!-- 6 -->
+        <article class="card-katalog" data-kategori="Otomasi & OPAC">
+          <img src="gambar/COVER-6.jpeg" alt="Sampul Adopsi OPAC Menggunakan Technology Acceptance Model" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">How I Changed My Life</span>
+            <h3>06. The Let Them Theory: A Life-Changing Tool That Millions of People Can't Stop Talking About</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang: </strong>  Mel Robbins, Sawyer Robbins</li>
+              <li><strong>Penerbit: </strong>  Hay House</li>
+              <li><strong>Tahun: </strong> 24 Desember 2024</li>
+              <li><strong>Nomor Panggil: </strong> 158.1 ROB l</li>
+              <li><strong>ISBN: </strong>  9781788176651, 1788176650</li>
+              <li><strong>Format: </strong> Buku elektronik</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/The_Let_Them_Theory/qOErEQAAQBAJ?hl=id&gbpv=1&dq=The%20Let%20Them%20Theory&pg=PA1&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="card-katalog" data-kategori="Ilmu Perpustakaan">
+          <img src="gambar/COVER-7.jpeg" alt="Sampul Klasifikasi Persepuluhan Dewey DDC" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">A Novel</span>
+            <h3>07. Yesteryear</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang: </strong>  Caro Claire Burke</li>
+              <li><strong>Penerbit: </strong> Knopf Canada</li>
+              <li><strong>Tahun: </strong> 7 April 2026</li>
+              <li><strong>Nomor Panggil: </strong> 813.6 BUR y</li>
+              <li><strong>ISBN: </strong>  9781039057920, 1039057926</li>
+              <li><strong>Format: </strong> Sampul kertas</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/Yesteryear/QP11EQAAQBAJ?hl=id&gbpv=1&dq=Yesteryear&pg=PP1&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="card-katalog" data-kategori="Literasi Digital">
+          <img src="gambar/COVER-8.jpeg" alt="Sampul Penelusuran Informasi Ilmiah dan Etika Sitasi" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">Literasi Digital</span>
+            <h3>08. Strategi Penelusuran Informasi Ilmiah &amp; Etika Sitasi</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang: </strong> Nugroho, A. &amp; Wulandari, R.</li>
+              <li><strong>Penerbit: </strong> Literasi Akademik Nusantara</li>
+              <li><strong>Tahun: </strong> 16 April 2026</li>
+              <li><strong>Nomor Panggil: </strong> 880.09 CLA c</li>
+              <li><strong>ISBN: </strong></li>
+              <li><strong>Format: </strong> </li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/The_Classical_Reception_and_Impact_of_Wo/dNnAEQAAQBAJ?hl=id&gbpv=1&dq=Katabasis&pg=PA1&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="card-katalog" data-kategori="Desain Web">
+          <img src="gambar/COVER-9.jpeg" alt="Sampul Tata Letak Responsif HTML dan CSS Modern" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">Kejamnya Kutukan</span>
+            <h3>09. THE BALLAD OF NEVER AFTER</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang:</strong> STEPHANIE GARBER</li>
+              <li><strong>Penerbit:</strong>  Noura Books</li>
+              <li><strong>Tahun:</strong>15 Agustus 2023</li>
+              <li><strong>Nomor Panggil:</strong> 813.6 COL s</li>
+              <li><strong>ISBN:</strong>  9786232423558, 6232423550</li>
+              <li><strong>Format:</strong> Buku elektronik</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/THE_BALLAD_OF_NEVER_AFTER/wQ_REAAAQBAJ?hl=id&gbpv=1&pg=PP1&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="card-katalog" data-kategori="Ilmu Perpustakaan">
+          <img src="gambar/COVER-10.jpeg" alt="Sampul Manajemen Koleksi dan Preservasi Dokumen Digital" class="cover-buku" />
+          <div class="card-body">
+            <span class="badge-kategori">Sunrise</span>
+            <h3>10. Sunrise on the Reaping (svensk utgåva)</h3>
+            <ul class="meta-list">
+              <li><strong>Pengarang:</strong>  Suzanne Collins</li>
+              <li><strong>Penerbit:</strong> Bonnier Carlsen</li>
+              <li><strong>Tahun: </strong> 18 Maret 2025</li>
+              <li><strong>Nomor Panggil: </strong> 813.6 GAR b</li>
+              <li><strong>ISBN: </strong> 9789179799946, 9179799949</li>
+              <li><strong>Format:</strong> Buku elektronik</li>
+            </ul>
+            <a href="https://www.google.co.id/books/edition/Sunrise_on_the_Reaping_svensk_utg%C3%A5va/lK6eEQAAQBAJ?hl=id&gbpv=1&dq=Sunrise%20on%20the%20Reaping&pg=PT2&printsec=frontcover" target="_blank" rel="noopener noreferrer" class="link-koleksi">
+              Baca Buku →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Footer Website">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- KOLOM 1: WEBLINK -->
+        <div class="footer-col">
+          <h3>WEBLINK</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">
+                Google Scholar
+              </a>
+            </li>
+            <li>
+              <a href="https://onesearch.id" target="_blank" rel="noopener noreferrer">
+                Indonesia Onesearch
+              </a>
+            </li>
+            <li>
+              <a href="https://www.perpusnas.go.id" target="_blank" rel="noopener noreferrer">
+                Perpustakaan Nasional
+              </a>
+            </li>
+            <li>
+              <a href="katalog.html">Katalog Koleksi Pribadi</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- KOLOM 2: KERJASAMA / REFERENSI -->
+        <div class="footer-col">
+          <h3>KERJASAMA</h3>
+          <ul class="footer-list">
+            <li><a href="profil.html">Profil Perpustakaan</a></li>
+            <li><a href="layanan.html">Layanan Literasi</a></li>
+            <li><a href="berita.html">Berita &amp; Artikel</a></li>
+            <li><a href="petugas.html">Pengelola &amp; Petugas</a></li>
+          </ul>
+        </div>
+
+        <!-- KOLOM 3: KONTAK KAMI -->
+        <div class="footer-col">
+          <h3>KONTAK KAMI</h3>
+          <ul class="footer-info">
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5z"/>
+              </svg>
+              <div>
+                <strong>Fathur’s blue personal library</strong>
+                <span>Salatiga, Jawa Tengah</span>
+              </div>
+            </li>
+
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.21 2.2z"/>
+              </svg>
+              <span>Telepon: <a href="tel:+62858-7512-0458">+62 858-7512-0458</a></span>
+            </li>
+
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+              <span>Email: <a href="mailto:fathurradensyahalghifari@gmail.com">fathurradensyahalghifari@gmail.com</a></span>
+            </li>
+
+            <li>
+              <span>Halaman: <a href="kontak.html">Hubungi Kami</a></span>
+            </li>
+          </ul>
+
+          <div class="sosmed-list" aria-label="Tautan media sosial dan profil">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="sosmed-btn">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zm5.25-3.25a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25z"/>
+              </svg>
+            </a>
+
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="sosmed-btn">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M21.6 7.2a2.75 2.75 0 0 0-1.94-1.95C17.95 4.8 12 4.8 12 4.8s-5.95 0-7.66.45A2.75 2.75 0 0 0 2.4 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .4 4.8 2.75 2.75 0 0 0 1.94 1.95c1.71.45 7.66.45 7.66.45s5.95 0 7.66-.45a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.4-4.8zM10 15.2V8.8l5.4 3.2-5.4 3.2z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- KOLOM 4: PETA PETUNJUK -->
+        <div class="footer-col">
+          <h3>PETA PETUNJUK</h3>
+          <div class="footer-map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=110.4850%2C-7.3450%2C110.5200%2C-7.3150&amp;layer=mapnik"
+              title="Peta lokasi Salatiga"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BILAH COPYRIGHT PALING BAWAH -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>&copy; 2026 Fathur’s blue personal library — Fathur Radensyah Alghifari.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const inputCari = document.getElementById("cariKoleksi");
+    const selectKategori = document.getElementById("filterKategori");
+    const kartuKoleksi = document.querySelectorAll(".card-katalog");
+    const infoJumlah = document.getElementById("infoJumlahKoleksi");
+
+    function saringKatalog() {
+      const kataKunci = inputCari.value.trim().toLowerCase();
+      const kategoriDipilih = selectKategori.value;
+      let jumlahTampil = 0;
+
+      kartuKoleksi.forEach((kartu) => {
+        const kategoriKartu = kartu.getAttribute("data-kategori");
+        const teksKartu = kartu.innerText.toLowerCase();
+
+        const cocokKategori =
+          kategoriDipilih === "semua" || kategoriKartu === kategoriDipilih;
+        const cocokPencarian =
+          kataKunci === "" || teksKartu.includes(kataKunci);
+
+        if (cocokKategori && cocokPencarian) {
+          kartu.style.display = "flex";
+          jumlahTampil++;
+        } else {
+          kartu.style.display = "none";
+        }
+      });
+
+      infoJumlah.textContent = `Menampilkan ${jumlahTampil} dari ${kartuKoleksi.length} koleksi`;
+    }
+
+    inputCari.addEventListener("input", saringKatalog);
+    selectKategori.addEventListener("change", saringKatalog);
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>

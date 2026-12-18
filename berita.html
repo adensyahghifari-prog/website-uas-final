@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berita &amp; Artikel — Fathur’s blue personal library</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi Utama">
+      <a href="index.html" class="brand">
+        <img src="gambar/logo.jpeg" alt="Logo Fathur’s blue personal library" class="brand-logo" />
+        <span>Fathur’s blue personal library</span>
+      </a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Buka Menu">
+        ☰ Menu
+      </button>
+
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="katalog.html">Katalog Koleksi</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="berita.html" class="aktif">Berita &amp; Artikel</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="petugas.html">Petugas</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HEADER HALAMAN BERITA -->
+    <section class="berita-header" aria-labelledby="judul-berita">
+      <span class="hero-tag">Publikasi &amp; Warta Resmi</span>
+      <h1 id="judul-berita">Berita Resmi &amp; Artikel</h1>
+      <p>
+        Klik salah satu berita di bawah ini untuk masuk ke halaman isi berita lengkap beserta
+        dokumentasi gambarnya di <strong>Fathur’s blue personal library</strong>.
+      </p>
+    </section>
+
+    <!-- FILTER TOPIK BERITA -->
+    <section class="berita-kontrol" aria-label="Filter Berita">
+      <div class="filter-chips" role="group" aria-label="Kategori berita">
+        <button type="button" class="chip-btn aktif" data-filter-berita="semua">Semua Berita</button>
+        <button type="button" class="chip-btn" data-filter-berita="Berita Resmi">Berita Resmi</button>
+        <button type="button" class="chip-btn" data-filter-berita="Pengumuman Koleksi">Pengumuman Koleksi</button>
+        <button type="button" class="chip-btn" data-filter-berita="Literasi & Informasi">Literasi &amp; Informasi</button>
+      </div>
+      <p id="infoJumlahBerita" class="info-jumlah">Menampilkan 6 berita</p>
+    </section>
+
+    <!-- DAFTAR KARTU BERITA -->
+    <section class="berita-daftar" aria-labelledby="judul-daftar-berita">
+      <h2 id="judul-daftar-berita" class="section-title">Berita Terbaru</h2>
+
+      <div class="list-berita">
+        <!-- KARTU BERITA 1 (Berita Resmi -> berita-1.html) -->
+        <article class="card-berita" data-kategori="Berita Resmi">
+          <a href="berita-1.html" class="link-gambar-berita">
+            <img
+              src="gambar/berita-1.jpeg"
+              alt="Dokumentasi halaman berita resmi Fathur’s blue personal library"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Berita Resmi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="berita-1.html" class="judul-berita-link">
+                Penelitian Unilak Ungkap Tren Pemberitaan Perpustakaan di Media Digital Nasional: Dominasi Berita Positif, Detik.com Terbanyak
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              berita berdasarkan hasil penelitian skripsi dari Universitas Lancang Kuning tersebut, lengkap dengan gambar dokumentasi liputannya
+            </p>
+
+            <a href="berita-1.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+        <!-- KARTU BERITA 2 (Berita Resmi -> berita-2.html) -->
+        <article class="card-berita" data-kategori="Berita Resmi">
+          <a href="berita-2.html" class="link-gambar-berita">
+            <img
+              src="gambar/berita-2.jpeg"
+              alt="Keterangan gambar berita ke-2"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Berita Resmi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="berita-2.html" class="judul-berita-link">
+                Perpustakaan Manfaatkan Website untuk Sebarkan Pengetahuan tentang COVID-19
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              Empat perpustakaan di Indonesia memanfaatkan website sebagai sarana penyebaran informasi dan edukasi mengenai COVID-19. Informasi yang disajikan mencakup kesehatan, pencegahan virus, hingga kesehatan psikologis masyarakat.
+            </p>
+
+            <a href="berita-2.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+        <!-- KARTU BERITA 3 (Berita Resmi -> berita-3.html) -->
+        <article class="card-berita" data-kategori="Berita Resmi">
+          <a href="berita-3.html" class="link-gambar-berita">
+            <img
+              src="gambar/berita-6.jpeg"
+              alt="Keterangan gambar berita ke-3"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Berita Resmi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="berita-3.html" class="judul-berita-link">
+                Menghadapi Era Post-Truth: Generasi Muda Dituntut Jadi 'Pejuang Literasi' di Tengah Banjir Hoaks
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              Sekelompok mahasiswa berdiskusi dan melakukan verifikasi informasi dalam kegiatan literasi digital di perpustakaan kampus. (Foto ilustrasi: Dokumentasi Berita)
+            </p>
+
+            <a href="berita-3.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+        <!-- KARTU BERITA 4 (Berita Resmi -> berita-4.html) -->
+        <article class="card-berita" data-kategori="Berita Resmi">
+          <a href="berita-4.html" class="link-gambar-berita">
+            <img
+              src="gambar/berita-10.jpeg"
+              alt="Keterangan gambar berita ke-4"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Berita Resmi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="berita-4.html" class="judul-berita-link">
+                Perpustakaan Jadi Benteng Literasi Informasi Masyarakat di Era Digital
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              Peran perpustakaan dalam meningkatkan literasi informasi di kalangan masyarakat: sebuah systematic literature review" karya Leila Setia Ningsih dan Retno Sayekti (Pustaka Karya, Vol. 11 No. 2, Desember 2023)
+            </p>
+
+            <a href="berita-4.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+        <!-- KARTU BERITA 5 (Berita Resmi -> berita-5.html) -->
+        <article class="card-berita" data-kategori="Berita Resmi">
+          <a href="berita-5.html" class="link-gambar-berita">
+            <img
+              src="gambar/berita-11.jpeg"
+              alt="Keterangan gambar berita ke-5"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Berita Resmi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="berita-5.html" class="judul-berita-link">
+                Mahasiswa KPI Universitas Nurul Jadid dan IJTI Tapal Kuda Perkuat Literasi Informasi Warga Jember Lewat Berita YouTube
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+             berawal dari kerentanan masyarakat Jember terhadap arus informasi yang belum terverifikasi di media sosial, mulai dari isu sosial hingga kebencanaan.
+            </p>
+
+            <a href="berita-5.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+        <!-- KARTU PENGUMUMAN KOLEKSI 1 (Pengumuman Koleksi -> pengumuman-1.html) -->
+        <article class="card-berita" data-kategori="Pengumuman Koleksi">
+          <a href="pengumuman-1.html" class="link-gambar-berita">
+            <img
+              src="gambar/pengumuman-1.jpeg"
+              alt="Dokumentasi pengumuman koleksi terbaru perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Pengumuman Koleksi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="pengumuman-1.html" class="judul-berita-link">
+                PENGADAAN &amp; EKONOMI DAERAH
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              Tingkatkan Efisiensi ATK, Pemkab Muara Enim Luncurkan Koleksi Konsolidasi Kertas HVS di Katalog Elektronik Versi 6.
+            </p>
+
+            <a href="pengumuman-1.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+        <!-- KARTU PENGUMUMAN KOLEKSI 2 (TAMBAHAN BARU -> pengumuman-2.html) -->
+        <article class="card-berita" data-kategori="Pengumuman Koleksi">
+          <a href="pengumuman-2.html" class="link-gambar-berita">
+            <img
+              src="gambar/pengumuman-2.jpeg"
+              alt="Dokumentasi pengumuman koleksi kedua perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Pengumuman Koleksi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="pengumuman-2.html" class="judul-berita-link">
+                Jejak Awal Pers Perjuangan di Yogyakarta: Dari Budi Utomo, Percetakan Mardi Mulyo, hingga Lahirnya Sedya Tama
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              Sejarah mencatat bahwa surat kabar di Indonesia telah hadir sejak abad ke-17
+            </p>
+
+            <a href="pengumuman-2.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+         <!-- KARTU PENGUMUMAN KOLEKSI 3 (TAMBAHAN BARU -> pengumuman-3.html) -->
+        <article class="card-berita" data-kategori="Pengumuman Koleksi">
+          <a href="pengumuman-3.html" class="link-gambar-berita">
+            <img
+              src="gambar/pengumuman-6.jpeg"
+              alt="Dokumentasi pengumuman koleksi ketiga perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Pengumuman Koleksi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="pengumuman-3.html" class="judul-berita-link">
+               Sempat Lumpuh Akibat Peretasan, Perpustakaan Poliwangi Hadirkan Website Baru Berbasis Design Thinking
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+             Website baru yang dibangun menggunakan platform WordPress dengan kustomisasi tema ini dirancang untuk menjawab seluruh permasalahan tersebut.
+            </p>
+
+            <a href="pengumuman-3.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+         <!-- KARTU PENGUMUMAN KOLEKSI 4 (TAMBAHAN BARU -> pengumuman-4.html) -->
+        <article class="card-berita" data-kategori="Pengumuman Koleksi">
+          <a href="pengumuman-4.html" class="link-gambar-berita">
+            <img
+              src="gambar/pengumuman-10.jpeg"
+              alt="Dokumentasi pengumuman koleksi keempat perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Pengumuman Koleksi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="pengumuman-4.html" class="judul-berita-link">
+                Berita Utama (Hard News / Laporan Khusus)
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+Hasil kajian ini menyoroti sejumlah fakta penting mengenai tata kelola terbitan berkala—mulai dari jurnal, majalah, buletin, laporan berkala, hingga warta—yang sebagian besar memuat artikel ilmiah-populer, ulasan hasil riset, berita, dan esai.
+            </p>
+
+            <a href="pengumuman-4.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+         <!-- KARTU PENGUMUMAN KOLEKSI 5 (TAMBAHAN BARU -> pengumuman-5.html) -->
+        <article class="card-berita" data-kategori="Pengumuman Koleksi">
+          <a href="pengumuman-5.html" class="link-gambar-berita">
+            <img
+              src="gambar/pengumuman-12.jpeg"
+              alt="Dokumentasi pengumuman koleksi kelima perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Pengumuman Koleksi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="pengumuman-5.html" class="judul-berita-link">
+                Pendidikan & Hukum
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+             "Penerapan Prinsip Pembatasan Hak Cipta di Perpustakaan Universitas Muhammadiyah Magelang" karya Nurman Adi Saputra (Program Studi Ilmu Hukum, Fakultas Hukum, Universitas Muhammadiyah Magelang, 2025). Penelitian lapangan berpendekatan yuridis sosiologis ini mengkaji keseimbangan antara akses pendidikan dan perlindungan hak cipta melalui wawancara pustakawan serta telaah UU No. 28 Tahun 2014 (khususnya Pasal 43, 44, dan 48), Konvensi Bern, Perjanjian TRIPS, dan WIPO Copyright Treaty.            </p>
+
+            <a href="pengumuman-5.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+
+        <!-- KARTU LITERASI DAN INFORMASI 1 (TAMBAHAN BARU -> literasi-1.html) -->
+        <article class="card-berita" data-kategori="Literasi & Informasi">
+          <a href="literasi-1.html" class="link-gambar-berita">
+            <img
+              src="gambar/literasi-1.jpeg"
+              alt="Dokumentasi artikel literasi dan informasi perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Literasi &amp; Informasi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="literasi-1.html" class="judul-berita-link">
+              Banjir Informasi Era Digital Tekankan Pentingnya Literasi Informasi untuk Belajar Sepanjang Hayat
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+            Literasi informasi merupakan proses pembelajaran seumur hidup yang akan menjadi bekal seseorang dalam mencari informasi, bukan hanya dalam pendidikan, tetapi juga dalam bermasyarakat.
+            </p>
+
+            <a href="literasi-1.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+         <!-- KARTU LITERASI DAN INFORMASI 2 (TAMBAHAN BARU -> literasi-2.html) -->
+        <article class="card-berita" data-kategori="Literasi & Informasi">
+          <a href="literasi-2.html" class="link-gambar-berita">
+            <img
+              src="gambar/literasi-2.jpeg"
+              alt="Dokumentasi artikel literasi dan informasi perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Literasi &amp; Informasi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="literasi-2.html" class="judul-berita-link">
+             Pengguna Internet Tembus 221 Juta Jiwa, Peneliti Soroti Urgensi Literasi Media sebagai Benteng Utama Lawan Hoaks di Media Sosial
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              "Peran Literasi Media dalam Memerangi Berita Hoax pada Media Sosial" (Abd. Syukur dkk., UIN Sultan Syarif Kasim Riau, Januari 2025)
+            </p>
+
+            <a href="literasi-2.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+          <!-- KARTU LITERASI DAN INFORMASI 3 (TAMBAHAN BARU -> literasi-3.html) -->
+        <article class="card-berita" data-kategori="Literasi & Informasi">
+          <a href="literasi-3.html" class="link-gambar-berita">
+            <img
+              src="gambar/literasi-51.jpeg"
+              alt="Dokumentasi artikel literasi dan informasi perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Literasi &amp; Informasi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="literasi-3.html" class="judul-berita-link">
+              Menghadapi Era Post-Truth: Generasi Muda Dituntut Jadi 'Pejuang Literasi' di Tengah Banjir Hoaks Media Sosial
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+             strategi penelusuran sumber ilmiah serta pemanfaatan katalog digital secara efektif untuk mendukung keterampilan riset dan verifikasi informasi di era post-truth
+            </p>
+
+            <a href="literasi-3.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+          <!-- KARTU LITERASI DAN INFORMASI 4 (TAMBAHAN BARU -> literasi-4.html) -->
+        <article class="card-berita" data-kategori="Literasi & Informasi">
+          <a href="literasi-4.html" class="link-gambar-berita">
+            <img
+              src="gambar/literasi-8.jpeg"
+              alt="Dokumentasi artikel literasi dan informasi perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Literasi &amp; Informasi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="literasi-4.html" class="judul-berita-link">
+              Banjir Informasi di Era Digital: Urgensi Literasi Informasi dan Kritis (LIK) dalam Kurikulum Pendidikan serta Perspektif Islam
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+             Katalog Digital: Bedakan OPAC, repositori, dan basis data jurnal, gunakan pencarian lanjutan serta tautan subjek, dan simpan kutipan ke reference manager sambil cek akses koleksi.         </p>
+
+            <a href="literasi-4.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+
+          <!-- KARTU LITERASI DAN INFORMASI 5 (TAMBAHAN BARU -> literasi-5.html) -->
+        <article class="card-berita" data-kategori="Literasi & Informasi">
+          <a href="literasi-5.html" class="link-gambar-berita">
+            <img
+              src="gambar/literasi-12.jpeg"
+              alt="Dokumentasi artikel literasi dan informasi perpustakaan"
+              class="gambar-berita"
+            />
+          </a>
+
+          <div class="berita-konten">
+            <div class="berita-meta">
+              <span class="badge-kategori">Literasi &amp; Informasi</span>
+              <time datetime="2026-12-17">17 Desember 2026</time>
+              <span>Oleh: Fathur Radensyah Alghifari</span>
+            </div>
+
+            <h3>
+              <a href="literasi-5.html" class="judul-berita-link">
+              Bedah Bahasa di Balik Berita "Literasi RI Masih Rendah": Peneliti Unila Ungkap Bagaimana Media Membentuk Persepsi Publik
+              </a>
+            </h3>
+
+            <p class="ringkasan-berita">
+              Penelusuran sumber ilmiah yang efektif dimulai dari perumusan kebutuhan informasi yang spesifik sebelum membuka basis data.
+                    </p>
+
+            <a href="literasi-5.html" class="link-koleksi">Baca Berita Lengkap →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+   <footer class="site-footer" aria-label="Footer Website">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- KOLOM 1: WEBLINK -->
+        <div class="footer-col">
+          <h3>WEBLINK</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">
+                Google Scholar
+              </a>
+            </li>
+            <li>
+              <a href="https://onesearch.id" target="_blank" rel="noopener noreferrer">
+                Indonesia Onesearch
+              </a>
+            </li>
+            <li>
+              <a href="https://www.perpusnas.go.id" target="_blank" rel="noopener noreferrer">
+                Perpustakaan Nasional
+              </a>
+            </li>
+            <li>
+              <a href="katalog.html">Katalog Koleksi Pribadi</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- KOLOM 2: KERJASAMA / REFERENSI -->
+        <div class="footer-col">
+          <h3>KERJASAMA</h3>
+          <ul class="footer-list">
+            <li><a href="profil.html">Profil Perpustakaan</a></li>
+            <li><a href="layanan.html">Layanan Literasi</a></li>
+            <li><a href="berita.html">Berita &amp; Artikel</a></li>
+            <li><a href="petugas.html">Pengelola &amp; Petugas</a></li>
+          </ul>
+        </div>
+
+        <!-- KOLOM 3: KONTAK KAMI -->
+        <div class="footer-col">
+          <h3>KONTAK KAMI</h3>
+          <ul class="footer-info">
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5z"/>
+              </svg>
+              <div>
+                <strong>Fathur’s blue personal library</strong>
+                <span>Salatiga, Jawa Tengah</span>
+              </div>
+            </li>
+
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.21 2.2z"/>
+              </svg>
+              <span>Telepon: <a href="tel:+62858-7512-0458">+62 858-7512-0458</a></span>
+            </li>
+
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+              <span>Email: <a href="mailto:fathurradensyahalghifari@gmail.com">fathurradensyahalghifari@gmail.com</a></span>
+            </li>
+
+            <li>
+              <span>Halaman: <a href="kontak.html">Hubungi Kami</a></span>
+            </li>
+          </ul>
+
+          <div class="sosmed-list" aria-label="Tautan media sosial dan profil">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="sosmed-btn">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zm5.25-3.25a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25z"/>
+              </svg>
+            </a>
+
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="sosmed-btn">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M21.6 7.2a2.75 2.75 0 0 0-1.94-1.95C17.95 4.8 12 4.8 12 4.8s-5.95 0-7.66.45A2.75 2.75 0 0 0 2.4 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .4 4.8 2.75 2.75 0 0 0 1.94 1.95c1.71.45 7.66.45 7.66.45s5.95 0 7.66-.45a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.4-4.8zM10 15.2V8.8l5.4 3.2-5.4 3.2z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- KOLOM 4: PETA PETUNJUK -->
+        <div class="footer-col">
+          <h3>PETA PETUNJUK</h3>
+          <div class="footer-map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=110.4850%2C-7.3450%2C110.5200%2C-7.3150&amp;layer=mapnik"
+              title="Peta lokasi Salatiga"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BILAH COPYRIGHT PALING BAWAH -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>&copy; 2026 Fathur’s blue personal library — Fathur Radensyah Alghifari.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const tombolFilterBerita = document.querySelectorAll("[data-filter-berita]");
+    const kartuBerita = document.querySelectorAll(".card-berita");
+    const infoJumlahBerita = document.getElementById("infoJumlahBerita");
+
+    tombolFilterBerita.forEach((tombol) => {
+      tombol.addEventListener("click", () => {
+        tombolFilterBerita.forEach((btn) => btn.classList.remove("aktif"));
+        tombol.classList.add("aktif");
+
+        const kategori = tombol.getAttribute("data-filter-berita");
+        let tampil = 0;
+
+        kartuBerita.forEach((kartu) => {
+          const kategoriKartu = kartu.getAttribute("data-kategori");
+          if (kategori === "semua" || kategoriKartu === kategori) {
+            kartu.style.display = "grid";
+            tampil++;
+          } else {
+            kartu.style.display = "none";
+          }
+        });
+
+        infoJumlahBerita.textContent = `Menampilkan ${tampil} dari ${kartuBerita.length} berita`;
+      });
+    });
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>

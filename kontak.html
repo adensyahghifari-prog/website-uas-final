@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — Fathur’s blue personal library</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi Utama">
+      <a href="index.html" class="brand">
+        <img src="gambar/logo.jpeg" alt="Logo Fathur’s blue personal library" class="brand-logo" />
+        <span>Fathur’s blue personal library</span>
+      </a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Buka Menu">
+        ☰ Menu
+      </button>
+
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="katalog.html">Katalog Koleksi</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="berita.html">Berita &amp; Artikel</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="petugas.html">Petugas</a></li>
+        <li><a href="kontak.html" class="aktif">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HEADER HALAMAN KONTAK -->
+    <section class="berita-header" aria-labelledby="judul-kontak">
+      <span class="hero-tag">Informasi &amp; Layanan Pemustaka</span>
+      <h1 id="judul-kontak">Hubungi Kami</h1>
+      <p>
+        Informasi alamat lengkap, kontak resmi, jam layanan, serta tautan media sosial
+        <strong>Fathur’s blue personal library</strong>.
+      </p>
+    </section>
+
+    <!-- GRID KARTU INFORMASI KONTAK & JAM LAYANAN -->
+    <section class="kontak-grid" aria-label="Detail Kontak Perpustakaan">
+      <!-- KOLOM KIRI: INFORMASI KONTAK -->
+      <div class="kontak-card">
+        <h2 class="kontak-subjudul">Informasi Kontak</h2>
+
+        <ul class="kontak-list">
+          <!-- ALAMAT LENGKAP -->
+          <li class="kontak-item">
+            <span class="kontak-ikon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5z"/>
+              </svg>
+            </span>
+            <div class="kontak-teks">
+              <span class="kontak-label">Alamat Lengkap</span>
+              <p>Kp. Cipeuteuy RT/RW 004/007 Desa Cikakak Kecamatan Cikakak</p>
+            </div>
+          </li>
+
+          <!-- EMAIL -->
+          <li class="kontak-item">
+            <span class="kontak-ikon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+            </span>
+            <div class="kontak-teks">
+              <span class="kontak-label">Email</span>
+              <p><a href="mailto:fathurradensyahalghifari@gmail.com">fathurradensyahalghifari@gmail.com</a></p>
+            </div>
+          </li>
+
+          <!-- NOMOR TELEPON / WHATSAPP -->
+          <li class="kontak-item">
+            <span class="kontak-ikon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.21 2.2z"/>
+              </svg>
+            </span>
+            <div class="kontak-teks">
+              <span class="kontak-label">Nomor Telepon / WhatsApp</span>
+              <p><a href="tel:+62 858-7512-0458">+62 858-7512-0458</a></p>
+            </div>
+          </li>
+
+          <!-- JAM LAYANAN -->
+          <li class="kontak-item">
+            <span class="kontak-ikon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10.01 10.01 0 0 0 12 2zm1 11h-4v-2h2V6h2z"/>
+              </svg>
+            </span>
+            <div class="kontak-teks">
+              <span class="kontak-label">Jam Layanan</span>
+              <p>
+                Senin – Jumat: 08.00 – 16.00 WIB<br />
+                Sabtu: 09.00 – 13.00 WIB<br />
+                Minggu &amp; Libur Nasional: Tutup
+              </p>
+            </div>
+          </li>
+        </ul>
+
+        <!-- TAUTAN MEDIA SOSIAL -->
+        <div class="medsos-box">
+          <h3>Media Sosial &amp; Tautan Cepat</h3>
+          <div class="medsos-list">
+            <a href="https://wa.me/62085875120458" target="_blank" rel="noopener noreferrer" class="medsos-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.44 15.1L2 22l5.05-1.56A9.9 9.9 0 1 0 12.04 2zm5.79 14.11c-.24.67-1.4 1.28-1.93 1.36-.49.07-1.12.1-1.8-.12-.41-.13-.95-.3-1.63-.6-2.86-1.24-4.73-4.13-4.87-4.32-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.69-.17 1.36z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+
+            <a href="https://www.instagram.com/dinoaaden?cnvx=czNtZWh4M3BoNDVo" target="_blank" rel="noopener noreferrer" class="medsos-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 1 1-5 5 5 5 0 0 1 5-5zm0 2a3 3 0 1 0 3 3 3 3 0 0 0-3-3z"/>
+              </svg>
+              <span>Instagram</span>
+            </a>
+
+            <a href="https://youtube.com/@fathurradensyahalghifari?si=wuLOBiCTn60C4iIe" target="_blank" rel="noopener noreferrer" class="medsos-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/>
+              </svg>
+              <span>YouTube</span>
+            </a>
+
+            <a href="https://www.tiktok.com/@red.teamer5?_r=1&_t=ZS-9CIoaxmqVyG" target="_blank" rel="noopener noreferrer" class="medsos-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-2-2.76V9.4a6.34 6.34 0 1 0 5.45 6.27V8.76a8.26 8.26 0 0 0 4.77 1.52V6.86a4.77 4.77 0 0 1-1-.17z"/>
+              </svg>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- KOLOM KANAN: PETA LOKASI -->
+      <div class="kontak-card kontak-map-card">
+        <h2 class="kontak-subjudul">Peta Lokasi</h2>
+        <p class="kontak-map-desc">
+          Petunjuk lokasi wilayah <strong>Fathur’s blue personal library</strong> di Salatiga, Jawa Tengah.
+        </p>
+        <div class="kontak-map-wrap">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=110.4850%2C-7.3450%2C110.5200%2C-7.3150&amp;layer=mapnik"
+            title="Peta lokasi Salatiga"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Footer Website">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- KOLOM 1: WEBLINK -->
+        <div class="footer-col">
+          <h3>WEBLINK</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">
+                Google Scholar
+              </a>
+            </li>
+            <li>
+              <a href="https://onesearch.id" target="_blank" rel="noopener noreferrer">
+                Indonesia Onesearch
+              </a>
+            </li>
+            <li>
+              <a href="https://www.perpusnas.go.id" target="_blank" rel="noopener noreferrer">
+                Perpustakaan Nasional
+              </a>
+            </li>
+            <li>
+              <a href="katalog.html">Katalog Koleksi Pribadi</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- KOLOM 2: KERJASAMA / REFERENSI -->
+        <div class="footer-col">
+          <h3>KERJASAMA</h3>
+          <ul class="footer-list">
+            <li><a href="profil.html">Profil Perpustakaan</a></li>
+            <li><a href="layanan.html">Layanan Literasi</a></li>
+            <li><a href="berita.html">Berita &amp; Artikel</a></li>
+            <li><a href="petugas.html">Pengelola &amp; Petugas</a></li>
+          </ul>
+        </div>
+
+        <!-- KOLOM 3: KONTAK KAMI -->
+        <div class="footer-col">
+          <h3>KONTAK KAMI</h3>
+          <ul class="footer-info">
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5z"/>
+              </svg>
+              <div>
+                <strong>Fathur’s blue personal library</strong>
+                <span>Salatiga, Jawa Tengah</span>
+              </div>
+            </li>
+
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.21 2.2z"/>
+              </svg>
+              <span>Telepon: <a href="tel:+62858-7512-0458">+62 858-7512-0458</a></span>
+            </li>
+
+            <li class="item-ikon">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+              <span>Email: <a href="mailto:fathurradensyahalghifari@gmail.com">fathurradensyahalghifari@gmail.com</a></span>
+            </li>
+
+            <li>
+              <span>Halaman: <a href="kontak.html">Hubungi Kami</a></span>
+            </li>
+          </ul>
+
+          <div class="sosmed-list" aria-label="Tautan media sosial dan profil">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="sosmed-btn">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zm5.25-3.25a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25z"/>
+              </svg>
+            </a>
+
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="sosmed-btn">
+              <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M21.6 7.2a2.75 2.75 0 0 0-1.94-1.95C17.95 4.8 12 4.8 12 4.8s-5.95 0-7.66.45A2.75 2.75 0 0 0 2.4 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .4 4.8 2.75 2.75 0 0 0 1.94 1.95c1.71.45 7.66.45 7.66.45s5.95 0 7.66-.45a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.4-4.8zM10 15.2V8.8l5.4 3.2-5.4 3.2z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- KOLOM 4: PETA PETUNJUK -->
+        <div class="footer-col">
+          <h3>PETA PETUNJUK</h3>
+          <div class="footer-map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=110.4850%2C-7.3450%2C110.5200%2C-7.3150&amp;layer=mapnik"
+              title="Peta lokasi Salatiga"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BILAH COPYRIGHT PALING BAWAH -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>&copy; 2026 Fathur’s blue personal library — Fathur Radensyah Alghifari.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
