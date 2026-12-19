@@ -106,7 +106,7 @@ body {
       rgba(15, 41, 74, 0.55),
       rgba(29, 78, 216, 0.45)
     ),
-    url("../gambar/banner.jpg");
+    url("../gambar/banner-1.jpg");
   background-size: cover;
   background-position: center;
   color: #ffffff;
@@ -114,7 +114,6 @@ body {
   border-radius: 14px;
   margin-bottom: 2rem;
 }
-
 
 .hero h1 {
   font-size: 2rem;
@@ -282,6 +281,7 @@ body {
     font-size: 1.55rem;
   }
 }
+
 .unggulan {
   margin-top: 2rem;
 }
@@ -341,6 +341,7 @@ body {
   color: var(--biru-utama);
   margin-bottom: 0.45rem;
 }
+
 .link-koleksi {
   display: inline-block;
   margin-top: 0.75rem;
@@ -354,6 +355,7 @@ body {
   color: var(--biru-gelap);
   text-decoration: underline;
 }
+
 /* Footer Multi-Kolom */
 .site-footer {
   background-color: var(--biru-gelap);
@@ -484,6 +486,7 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
 /* Halaman Profil */
 .profil-header {
   background: linear-gradient(135deg, var(--biru-gelap), var(--biru-utama));
@@ -585,6 +588,7 @@ body {
     font-size: 1.45rem;
   }
 }
+
 /* Halaman Katalog Koleksi */
 .katalog-header {
   background: linear-gradient(135deg, var(--biru-gelap), var(--biru-utama));
@@ -688,6 +692,7 @@ body {
     width: 100%;
   }
 }
+
 /* Halaman Layanan */
 .layanan-header {
   background: linear-gradient(135deg, var(--biru-gelap), var(--biru-utama));
@@ -820,6 +825,7 @@ body {
     font-size: 1.45rem;
   }
 }
+
 /* Halaman Berita & Artikel */
 .berita-header {
   background: linear-gradient(135deg, var(--biru-gelap), var(--biru-utama));
@@ -952,6 +958,7 @@ body {
     max-height: 210px;
   }
 }
+
 /* Halaman Detail Berita */
 .kembali-bar {
   margin-bottom: 1.25rem;
@@ -1034,12 +1041,14 @@ body {
     font-size: 1.35rem;
   }
 }
+
 .isi-berita-lengkap h2 {
   color: var(--biru-gelap);
   font-size: 1.2rem;
   margin-top: 1.35rem;
   margin-bottom: 0.45rem;
 }
+
 /* Halaman Profil Petugas */
 .profil-petugas-hero {
   margin: 1.5rem 0;
@@ -1322,4 +1331,274 @@ body {
   .kontak-map-wrap {
     height: 280px;
   }
+}
+
+/* =========================================
+1. BANNER FOTO PER HALAMAN (HALAMAN 2–8)
+   ========================================= */
+.profil-header,
+.katalog-header,
+.layanan-header,
+.berita-header,
+.profil-petugas-hero,
+.kontak-banner {
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 12px 30px rgba(15, 41, 74, 0.16);
+}
+
+/* Halaman 2 — Profil */
+.profil-header {
+  background-image: linear-gradient(
+      rgba(15, 41, 74, 0.72),
+      rgba(29, 78, 216, 0.58)
+    ),
+    url("../gambar/banner-2.jpg");
+}
+
+/* Halaman 3 — Katalog Koleksi */
+.katalog-header {
+  background-image: linear-gradient(
+      rgba(15, 41, 74, 0.72),
+      rgba(29, 78, 216, 0.58)
+    ),
+    url("../gambar/banner-3.jpg");
+}
+
+/* Halaman 4 — Layanan */
+.layanan-header {
+  background-image: linear-gradient(
+      rgba(15, 41, 74, 0.72),
+      rgba(29, 78, 216, 0.58)
+    ),
+    url("../gambar/banner-4.jpg");
+}
+
+/* Halaman 5 — Berita & Artikel */
+.berita-header {
+  background-image: linear-gradient(
+      rgba(15, 41, 74, 0.72),
+      rgba(29, 78, 216, 0.58)
+    ),
+    url("../gambar/banner-5.jpg");
+}
+
+/* Halaman 6 — Galeri (pakai .galeri-header bila ditambah di galeri.html) */
+.galeri-header {
+  background-image: linear-gradient(
+      rgba(15, 41, 74, 0.72),
+      rgba(29, 78, 216, 0.58)
+    ),
+    url("../gambar/banner-6.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 2.25rem 1.75rem;
+  border-radius: 14px;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 12px 30px rgba(15, 41, 74, 0.16);
+}
+
+/* Halaman 7 — Petugas */
+.profil-petugas-hero {
+  background-image: linear-gradient(
+      rgba(15, 41, 74, 0.72),
+      rgba(29, 78, 216, 0.58)
+    ),
+    url("../gambar/banner-7.jpg");
+}
+
+/* Halaman 8 — Kontak (pakai .kontak-banner bila ditambah di kontak.html) */
+.kontak-banner {
+  background-image: linear-gradient(
+      rgba(15, 41, 74, 0.72),
+      rgba(29, 78, 216, 0.58)
+    ),
+    url("../gambar/banner-8.jpg");
+  color: #ffffff;
+  padding: 2.25rem 1.75rem;
+  border-radius: 14px;
+  margin-bottom: 1.75rem;
+}
+
+/* Efek shadow navbar saat halaman di-scroll */
+.site-header.scrolled {
+  box-shadow: 0 8px 24px rgba(8, 24, 44, 0.28);
+}
+
+/* Efek hover halus pada kartu */
+.card-koleksi,
+.card-katalog,
+.card-layanan,
+.card-berita,
+.vmt-kartu,
+.alur-item,
+.kontak-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-koleksi:hover,
+.card-katalog:hover,
+.card-layanan:hover,
+.card-berita:hover,
+.vmt-kartu:hover,
+.alur-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(15, 41, 74, 0.12);
+}
+
+/* Animasi muncul halus saat scroll */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal-item.tampil {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================
+   2. INTRO VORTEX TUNNEL (ALA VIDEO) + KODE + 🔥⚡💥💫✨
+   ========================================= */
+#introOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: radial-gradient(circle at center, #06152c 0%, #030914 68%, #000000 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: opacity 0.75s ease, transform 0.75s ease, visibility 0.75s ease;
+}
+
+#introOverlay.masuk-selesai {
+  opacity: 0;
+  transform: scale(1.25);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#tornadoCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Panel tengah neon biru seperti di video */
+.nexora-panel {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  color: #e0f2fe;
+  padding: 1.5rem 2.4rem;
+  border-radius: 10px;
+  border: 2px solid rgba(56, 189, 248, 0.85);
+  background: rgba(5, 16, 36, 0.78);
+  box-shadow:
+    0 0 28px rgba(37, 99, 235, 0.65),
+    inset 0 0 24px rgba(56, 189, 248, 0.25);
+  backdrop-filter: blur(4px);
+  max-width: min(520px, 90vw);
+}
+
+.nexora-panel h2 {
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-shadow: 0 0 14px rgba(56, 189, 248, 0.9);
+  margin-bottom: 0.35rem;
+}
+
+.nexora-sub {
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  color: #93c5fd;
+  text-transform: uppercase;
+  margin-bottom: 0.65rem;
+}
+
+.intro-timer {
+  font-size: 0.8rem;
+  color: #bae6fd;
+  opacity: 0.9;
+}
+
+/* Tombol pojok kanan bawah seperti di video */
+.intro-pojok {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 6;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.intro-btn-masuk,
+.intro-btn-suara {
+  border-radius: 6px;
+  padding: 0.45rem 0.95rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.intro-btn-masuk {
+  background: rgba(15, 41, 74, 0.9);
+  color: #e0f2fe;
+  border: 1.5px solid #38bdf8;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.45);
+}
+
+.intro-btn-masuk:hover {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.intro-btn-suara {
+  background: rgba(2, 6, 23, 0.82);
+  color: #93c5fd;
+  border: 1px solid rgba(147, 197, 253, 0.55);
+}
+
+/* =========================================
+3. TOMBOL KEMBALI KE ATAS
+   ========================================= */
+#btnKeAtas {
+  position: fixed;
+  right: 20px;
+  bottom: 22px;
+  z-index: 950;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: var(--biru-utama);
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(15, 41, 74, 0.28);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
+
+#btnKeAtas.muncul {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#btnKeAtas:hover {
+  background: var(--biru-gelap);
 }
