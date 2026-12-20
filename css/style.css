@@ -1602,3 +1602,168 @@ body {
 #btnKeAtas:hover {
   background: var(--biru-gelap);
 }
+
+body.bg-beranda {
+  background-image: linear-gradient(rgba(43, 83, 122, 0.72), rgba(156, 197, 238, 0.72)),
+    url("../gambar/bg-beranda.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.card-koleksi {
+  background-color: rgba(250, 234, 234, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-beranda {
+    background-attachment: scroll;
+  }
+}
+
+body.bg-profil {
+  background-image: linear-gradient(rgba(171, 193, 215, 0.72), rgba(97, 111, 74, 0.72)),
+    url("../gambar/bg-profil.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.profil-kartu,
+.vmt-kartu {
+  background-color: rgba(107, 142, 139, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-profil {
+    background-attachment: scroll;
+  }
+}
+
+body.bg-katalog {
+  background-image: linear-gradient(rgba(123, 144, 164, 0.72), rgba(214, 225, 237, 0.72)),
+    url("../gambar/bg-katalog.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.katalog-kontrol,
+.card-katalog {
+  background-color: rgba(193, 186, 155, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-katalog {
+    background-attachment: scroll;
+  }
+}
+
+body.bg-layanan {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.72), rgba(248, 250, 252, 0.72)),
+    url("../gambar/bg-layanan.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.layanan-kontrol,
+.card-layanan,
+.alur-item {
+  background-color: rgba(234, 175, 175, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-layanan {
+    background-attachment: scroll;
+  }
+}
+
+body.bg-berita {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.72), rgba(248, 250, 252, 0.72)),
+    url("../gambar/bg-berita.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.berita-kontrol,
+.card-berita {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-berita {
+    background-attachment: scroll;
+  }
+}
+
+body.bg-galeri {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.72), rgba(248, 250, 252, 0.72)),
+    url("../gambar/bg-galeri.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.galeri-bagian .card-berita {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-galeri {
+    background-attachment: scroll;
+  }
+}
+
+body.bg-petugas {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.72), rgba(248, 250, 252, 0.72)),
+    url("../gambar/bg-petugas.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.profil-petugas-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-petugas {
+    background-attachment: scroll;
+  }
+}
+
+body.bg-kontak {
+  background-image: linear-gradient(rgba(248, 250, 252, 0.72), rgba(248, 250, 252, 0.72)),
+    url("../gambar/bg-kontak.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.kontak-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  body.bg-kontak {
+    background-attachment: scroll;
+  }
+}
