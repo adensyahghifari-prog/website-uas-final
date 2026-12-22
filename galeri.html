@@ -33,7 +33,7 @@
 
   <main class="container">
     <!-- HEADER HALAMAN GALERI -->
-    <section class="berita-header" aria-labelledby="judul-galeri">
+    <section class="galeri-header" aria-labelledby="judul-galeri">
       <span class="hero-tag">Dokumentasi Visual</span>
       <h1 id="judul-galeri">Galeri Perpustakaan</h1>
       <p>
@@ -308,7 +308,7 @@
               <svg class="ikon-kecil" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.21 2.2z"/>
               </svg>
-              <span>Telepon: <a href="tel:+62858-7512-0458">+62 858-7512-0458</a></span>
+              <span>Telepon: <a href="tel:+6285875120458">+62 858-7512-0458</a></span>
             </li>
 
             <li class="item-ikon">
@@ -377,7 +377,7 @@
           kartuGaleri.forEach((kartu) => {
             const kategoriKartu = kartu.getAttribute("data-kategori");
             if (kategori === "semua" || kategoriKartu === kategori) {
-              kartu.style.display = "flex";
+              kartu.style.display = "grid";
               tampil++;
             } else {
               kartu.style.display = "none";
