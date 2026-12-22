@@ -1334,16 +1334,22 @@ body {
 }
 
 /* =========================================
-1. BANNER FOTO PER HALAMAN (HALAMAN 2–8)
+   1. BANNER FOTO PER HALAMAN (HALAMAN 2–8)
    ========================================= */
 .profil-header,
 .katalog-header,
 .layanan-header,
 .berita-header,
+.galeri-header,
 .profil-petugas-hero,
 .kontak-banner {
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding: 2.25rem 1.75rem;
+  border-radius: 14px;
+  margin-bottom: 1.75rem;
   box-shadow: 0 12px 30px rgba(15, 41, 74, 0.16);
 }
 
@@ -1376,49 +1382,47 @@ body {
 
 /* Halaman 5 — Berita & Artikel */
 .berita-header {
-  background-image: linear-gradient(
-      rgba(15, 41, 74, 0.72),
-      rgba(29, 78, 216, 0.58)
-    ),
-    url("../gambar/banner-5.jpg");
-}
-
-/* Halaman 6 — Galeri (pakai .galeri-header bila ditambah di galeri.html) */
-.galeri-header {
-  background-image: linear-gradient(
-      rgba(15, 41, 74, 0.72),
-      rgba(29, 78, 216, 0.58)
-    ),
-    url("../gambar/banner-6.jpg");
-  background-size: cover;
-  background-position: center;
+  background:
+    linear-gradient(rgba(15, 41, 74, 0.72), rgba(29, 78, 216, 0.58)),
+    url("../gambar/banner-5.jpg") center / cover no-repeat;
   color: #ffffff;
-  padding: 2.25rem 1.75rem;
+  padding: 100px 1.75rem;
   border-radius: 14px;
   margin-bottom: 1.75rem;
-  box-shadow: 0 12px 30px rgba(15, 41, 74, 0.16);
+}
+
+/* Halaman 6 — Galeri */
+.galeri-header {
+  background:
+    linear-gradient(rgba(15, 41, 74, 0.72), rgba(29, 78, 216, 0.58)),
+    url("../gambar/banner-6.jpg") center / cover no-repeat;
+  color: #ffffff;
+  padding: 2.30rem 1.80rem;
+  border-radius: 17px;
+  margin-bottom: 1.80rem;
 }
 
 /* Halaman 7 — Petugas */
 .profil-petugas-hero {
-  background-image: linear-gradient(
-      rgba(15, 41, 74, 0.72),
-      rgba(29, 78, 216, 0.58)
-    ),
-    url("../gambar/banner-7.jpg");
+  background:
+    linear-gradient(rgba(15, 41, 74, 0.72), rgba(29, 78, 216, 0.58)),
+    url("../gambar/banner-7.jpg") center / cover no-repeat;
+  color: #ffffff;
+  padding: 100px 1.80rem;
+  border-radius: 17px;
+  margin-bottom: 1.80rem;
 }
 
-/* Halaman 8 — Kontak (pakai .kontak-banner bila ditambah di kontak.html) */
+/* Halaman 8 — Kontak */
 .kontak-banner {
-  background-image: linear-gradient(
-      rgba(15, 41, 74, 0.72),
-      rgba(29, 78, 216, 0.58)
-    ),
-    url("../gambar/banner-8.jpg");
+  background:
+    linear-gradient(rgba(15, 41, 74, 0.72), rgba(29, 78, 216, 0.58)),
+    url("../gambar/banner-8.jpg") center / cover no-repeat;
   color: #ffffff;
-  padding: 2.25rem 1.75rem;
+  padding: 200px 1.75rem;
   border-radius: 14px;
   margin-bottom: 1.75rem;
+  box-shadow: 0 12px 30px rgba(15, 41, 74, 0.16);
 }
 
 /* Efek shadow navbar saat halaman di-scroll */
@@ -1460,7 +1464,7 @@ body {
 }
 
 /* =========================================
-   2. INTRO VORTEX TUNNEL (ALA VIDEO) + KODE + 🔥⚡💥💫✨
+2. INTRO VORTEX TUNNEL (ALA VIDEO) + KODE + 🔥⚡💥💫✨
    ========================================= */
 #introOverlay {
   position: fixed;
@@ -1763,6 +1767,13 @@ body.bg-kontak {
 }
 
 @media (max-width: 768px) {
+  body.bg-beranda,
+  body.bg-profil,
+  body.bg-katalog,
+  body.bg-layanan,
+  body.bg-berita,
+  body.bg-galeri,
+  body.bg-petugas,
   body.bg-kontak {
     background-attachment: scroll;
   }
